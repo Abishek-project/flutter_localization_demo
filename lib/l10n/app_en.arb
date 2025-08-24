@@ -1,0 +1,47 @@
+{
+  "@@locale": "en",
+  "appTitle": "Localization Demo",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "welcome": "Welcome!",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "hello": "Hello {name}!",
+  "@hello": {
+    "description": "A personalized greeting",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "John"
+      }
+    }
+  },
+  "counter": "Counter: {count}",
+  "@counter": {
+    "description": "Counter display with number",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "increment": "Increment",
+  "@increment": {
+    "description": "Button to increment counter"
+  },
+  "changeLanguage": "Change Language",
+  "@changeLanguage": {
+    "description": "Button to change language"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings page title"
+  },
+  "take": "Taking",
+  "@take": {
+    "description": "take"
+  }
+}

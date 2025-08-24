@@ -1,0 +1,11 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Démo de Localisation",
+  "welcome": "Bienvenue!",
+  "hello": "Bonjour {name}!",
+  "counter": "Compteur: {count}",
+  "increment": "Incrémenter",
+  "changeLanguage": "Changer la Langue",
+  "settings": "Paramètres",
+  "take": "prendre"
+}
